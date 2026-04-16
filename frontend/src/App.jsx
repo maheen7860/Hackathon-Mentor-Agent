@@ -5,7 +5,8 @@ import confetti from 'canvas-confetti';
 import { Play, Code, Layout, Users, Lightbulb, TrendingUp, Settings, ChevronRight, MessageSquare, Terminal, HelpCircle } from 'lucide-react';
 import './index.css';
 
-const API_BASE = "http://localhost:8000/api";
+// Dynamically target local python server OR public Render Python server deployment
+const API_BASE = import.meta.env.VITE_API_BASE || "http://localhost:8000/api";
 
 const PHASES = [
   { id: '1', name: "Profile Setup", icon: <Users size={18} /> },
