@@ -2,3 +2,6 @@ google-generativeai
 streamlit
 requests
 python-dotenv
+fastapi
+uvicorn
+pydantic
